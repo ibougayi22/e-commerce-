@@ -1,0 +1,33 @@
+<h1>modifiez le produit</h1>
+    <form action="/api/updateProductById" method="post" enctype="multipart/form-data">
+
+        <label for="productName">Nom du produit :</label>
+        <input type="text" id="productName" name="productName" >
+        <br><br>
+
+        <label for="brandName">Nom de la marque :</label>
+        <input type="text" id="brandName" name="brandName" >
+        <br><br>
+
+        <label for="category">Catégorie :</label>
+        <input type="text" id="category" name="category" >
+        <br><br>
+
+        <label enctype="multipart/form-data">Photo du produit: </label>
+            <input type="file" name="photo">
+        <br><br>
+
+        <label for="description">Description :</label>
+        <textarea id="description" name="description" rows="4" ></textarea>
+        <br><br>
+
+        <label for="price">Prix :</label>
+        <input type="text" id="price" name="price" >
+        <br><br>
+
+        <label for="sellingPrice">Prix de vente :</label>
+        <input type="text" id="sellingPrice" name="sellingPrice" >
+        <br><br>
+
+        <button type="submit">Ajouter le produit</button>
+    </form>

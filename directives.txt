@@ -1,0 +1,33 @@
+1/produit:
+trouver un produit pour chaque catégorie
+trouver tous les produit d'une catégorie
+trouver des produits pour plusieurs catégories précisé
+trouver des produits dont le nom et la catégorie correspond au regexp
+trouver tous les produits et les trier
+trouver un produit par id
+trouver un produit par id et le modifier
+ajouter un produit si c'est un admin
+
+1-2/help:
+authentification et création de req.userId 
+vérifier si l'utilisateur est admin ou non
+
+2/utilisateur:
+s'inscire
+se désinscire(res.clearCookie("token"))
+se connecter
+recevoir ses infos
+modifier ses infos
+accéder à tous les users
+
+3/panier:
+ajouter un produit au panier
+supprimer un produit du panier
+connaître le nombre de produits dans notre panier
+connaître tous les produits du panier d'un utilisateur
+ajouter un produit après avoir vérifié qu'on n'ai vérifié qu'il ne soit pas déjà dans notre panier
+
+4/schémas:
+panier:(id produit(ref product),id de l'utilisateur, quantité)
+produit:(nom,marque,catégorie,image,description,prix,prix de vente)
+utilisateur:(nom,mail(unique et requis),mot de passe,photos de profil,role)

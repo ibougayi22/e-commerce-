@@ -1,0 +1,28 @@
+<h1>modifier vos données</h1>
+<form action="/api/userUpdate" method="post" enctype="multipart/form-data">
+    <label for="name">Nom :</label>
+    <input type="text" id="name" name="name" >
+    <br><br>
+    
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email" >
+    <br><br>
+    
+    <label for="password">Mot de passe :</label>
+    <input type="password" id="password" name="password" >
+    <br><br>
+
+    <label for="photo">Photo de profil :</label>
+    <input type="file" id="photo" name="photo">
+    <br><br>
+
+    <label for="role">Choisissez un rôle :</label>
+    <select id="role" name="role" >
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+    </select>
+    <br><br>
+    
+    <button type="submit">Envoyer</button>
+</form>
+
